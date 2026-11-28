@@ -1,9 +1,5 @@
-"""SecureDoc Streamlit entrypoint and Overview page."""
-
 from __future__ import annotations
-
 import streamlit as st
-
 from core.exceptions import SecureDocError
 from storage.qdrant_client import check_qdrant_health
 from ui.components.container import get_app_container

@@ -3,15 +3,31 @@
 
 # Virtual environments
 .venv/
+venv/
 
 # Python cache
 __pycache__/
 *.py[cod]
+*$py.class
 
-# Environment variables
+# Environment variables & secrets
 .env
 .env.*
+!.env.example
+
+# Local runtime data & databases
+data/uploads/*
+!data/uploads/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
 
 # Logs
 *.log
 
+# Test & coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/

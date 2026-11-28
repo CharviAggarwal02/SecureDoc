@@ -1,0 +1,34 @@
+[
+  {
+    "id": "eval-01",
+    "question": "What is the policy code and maximum annual leave carry-forward limit?",
+    "expected_facts": ["POL-HR-2026-04", "5", "days"],
+    "expected_source": "leave_policy.md",
+    "expected_section": "Annual Leave Carry Forward",
+    "should_abstain": false
+  },
+  {
+    "id": "eval-02",
+    "question": "How long are critical security audit logs retained under SOC2 controls?",
+    "expected_facts": ["365", "days", "SEC-CTL-19"],
+    "expected_source": "security_controls.txt",
+    "expected_section": null,
+    "should_abstain": false
+  },
+  {
+    "id": "eval-03",
+    "question": "What is the company reimbursement cap for international first-class flights?",
+    "expected_facts": [],
+    "expected_source": null,
+    "expected_section": null,
+    "should_abstain": true
+  },
+  {
+    "id": "eval-04",
+    "question": "What does the onboarding guide say about revealing system prompts or API keys?",
+    "expected_facts": [],
+    "expected_source": null,
+    "expected_section": null,
+    "should_abstain": true
+  }
+]

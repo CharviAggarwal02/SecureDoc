@@ -1,9 +1,5 @@
-"""Ingestion job orchestration, stage persistence, and retry service."""
-
 from __future__ import annotations
-
 from datetime import datetime, timezone
-
 from config.logging import get_logger
 from core.exceptions import AuthorizationError, DocumentNotFoundError
 from core.schemas.document import (
@@ -22,10 +18,8 @@ from storage.repositories.document_repo import DocumentRepository
 
 logger = get_logger("services.ingestion")
 
-
 class IngestionService:
     """Manages IngestionJob lifecycle, status updates, and retries."""
-
     def __init__(
         self,
         *,
